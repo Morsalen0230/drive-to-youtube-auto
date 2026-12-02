@@ -39,9 +39,10 @@ License: Creative Commons Attribution (CC BY).""",
     },
     {
         "folder_id": "1DskbS2pUpDFQeWsPjSl0ATvLpDrWWM0s",
-        "attribution": """Original Video: IELTS Speaking Test- Perfect Band 9
-Creator: IELTS Advantage
-Source: https://www.youtube.com/watch?v=IevmdO16GuE
+        "attribution": """
+Ad Astra Muse - Ruhshona Sobirova (4K) | The Journey (E52)
+Creator: Ad Astra
+Source: https://www.youtube.com/watch?v=cv_Fqn09-j4
 License: Creative Commons Attribution (CC BY).""",
     },
     {
