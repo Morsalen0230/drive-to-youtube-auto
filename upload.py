@@ -39,8 +39,7 @@ License: Creative Commons Attribution (CC BY).""",
     },
     {
         "folder_id": "1DskbS2pUpDFQeWsPjSl0ATvLpDrWWM0s",
-        "attribution": """
-Ad Astra Muse - Ruhshona Sobirova (4K) | The Journey (E52)
+        "attribution": """Original Video: Ad Astra Muse - Ruhshona Sobirova (4K) | The Journey (E52)
 Creator: Ad Astra
 Source: https://www.youtube.com/watch?v=cv_Fqn09-j4
 License: Creative Commons Attribution (CC BY).""",
