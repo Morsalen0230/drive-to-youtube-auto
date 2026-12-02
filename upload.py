@@ -47,9 +47,9 @@ License: Creative Commons Attribution (CC BY).""",
     },
     {
         "folder_id": "1omq1SmE2TCpeD36wNVwbcSbNnkXhd1rn",
-        "attribution": """Original Video: IELTS Speaking- Perfect Pronunciation and Fluency
-Creator: IELTS Advantage
-Source: https://www.youtube.com/watch?v=8pnGARTYMpg
+        "attribution": """Original Video: Speaking English Fluently is Possible! 9 Tips to Improve English Speaking Skills🚀
+Creator: English Lessons with Kate
+Source: https://www.youtube.com/watch?v=I2ThEG1JBYM
 License: Creative Commons Attribution (CC BY).""",
     },
 ]
